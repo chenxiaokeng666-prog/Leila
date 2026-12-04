@@ -426,7 +426,7 @@ export function Settings({
                       <span className="sunset">Your PC.</span>
                     </h3>
                     <p>Made by tshado.</p>
-                    <span className="pill">LEILA 0.1</span>
+                    <span className="pill">LEILA {view.appVersion}</span>
                   </div>
                   <Card title="Credits">
                     <button className="settings-link" onClick={onCredits}>
